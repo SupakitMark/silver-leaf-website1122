@@ -1,0 +1,184 @@
+/* style.css */
+/* ------------------------------------------- */
+/* 1. Base Setup and Utilities */
+/* ------------------------------------------- */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fcfcfc;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+h1, h2 { color: #004d40; }
+
+/* ------------------------------------------- */
+/* 2. Header and Navigation */
+/* ------------------------------------------- */
+header {
+    background-color: #fff;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #004d40;
+    text-decoration: none;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #555;
+    padding: 10px 15px;
+    display: block;
+    font-weight: 500;
+}
+
+nav ul li a:hover {
+    color: #4CAF50;
+}
+
+/* ------------------------------------------- */
+/* 3. Footer */
+/* ------------------------------------------- */
+footer {
+    background-color: #f7f7f7;
+    color: #888;
+    text-align: center;
+    padding: 40px 0;
+    margin-top: 50px;
+    font-size: 0.9em;
+}
+
+/* ------------------------------------------- */
+/* 4. Card/Grid Layout (Used in 1111.jpg and 2222.jpg) */
+/* ------------------------------------------- */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.card {
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: box-shadow 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.card-content h3 a {
+    color: #004d40;
+    text-decoration: none;
+    font-size: 1.2em;
+}
+
+.rating {
+    color: gold;
+    font-size: 0.9em;
+    margin-top: 5px;
+}
+
+/* ------------------------------------------- */
+/* 5. Detail Page (33333.jpg Specifics) */
+/* ------------------------------------------- */
+.detail-header {
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+
+.verified {
+    color: #4CAF50;
+    font-weight: bold;
+    margin-right: 20px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.gallery-item {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.gallery-item.span-2 {
+    grid-column: span 2;
+}
+
+.map-section {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+    margin-top: 20px;
+}
+
+.map-container {
+    flex-basis: 60%;
+    height: 300px;
+    /* จำลองพื้นที่แผนที่ */
+    background-color: #e8f5e9; 
+    border-radius: 5px;
+}
+
+.address-info {
+    flex-basis: 40%;
+    padding-top: 20px;
+}
+
+/* ------------------------------------------- */
+/* 6. Responsive Adjustments */
+/* ------------------------------------------- */
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+    .map-section {
+        flex-direction: column;
+    }
+}

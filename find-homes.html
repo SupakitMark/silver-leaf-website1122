@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silver Leaf - Find Homes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">Silver Leaf</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="find-homes.html">Find Homes</a></li>
+                    <li><a href="#">List Your Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container" style="display: flex; gap: 30px; padding-top: 40px;">
+            <aside style="flex-basis: 25%; min-width: 200px;">
+                <select style="width: 100%; padding: 10px; border-radius: 5px; margin-bottom: 20px;">
+                    <option>Select a province</option>
+                </select>
+                
+                <div style="border: 1px solid #eee; padding: 15px; background-color: #fff;">
+                    <p style="font-weight: bold;">Property Rating</p>
+                    <label style="display: block; margin-bottom: 10px;"><input type="checkbox"> 5 Star</label>
+                    <label style="display: block; margin-bottom: 10px;"><input type="checkbox"> 4 Star</label>
+                    <label style="display: block; margin-bottom: 10px;"><input type="checkbox"> 3 Star</label>
+                    <label style="display: block; margin-bottom: 10px;"><input type="checkbox"> 2 Star</label>
+                    <label style="display: block; margin-bottom: 10px;"><input type="checkbox"> 1 Star</label>
+                </div>
+            </aside>
+
+            <section style="flex-basis: 75%;">
+                <div class="grid-container" style="grid-template-columns: repeat(auto-fit, minmax(450px, 1fr)); gap: 20px;">
+                    <div class="card" style="display: flex;">
+                        <img src="placeholder-home.jpg" alt="Yusokh Care" class="card-image" style="width: 150px; height: 100%; object-fit: cover;">
+                        <div class="card-content" style="flex-grow: 1;">
+                            <h3><a href="yusokh-detail.html">Yusokh Care Solution</a></h3>
+                            <p>350 Soi Sukhumvit 54, Phra Khanong Tai, Phra Khanong District, Bangkok 10260, Thailand</p>
+                            <div class="rating">⭐️⭐️⭐️⭐️ 4.7 (51 reviews)</div>
+                        </div>
+                    </div>
+                    
+                    <div class="card" style="display: flex;">
+                        <img src="placeholder-home.jpg" alt="Ban Lalisa" class="card-image" style="width: 150px; height: 100%; object-fit: cover;">
+                        <div class="card-content" style="flex-grow: 1;">
+                            <h3><a href="#">Ban Lalisa Sansai</a></h3>
+                            <p>Mae Faek Mai Subdistict, Sansai District, Chiang Mai, Thailand</p>
+                            <div class="rating">⭐️⭐️⭐️⭐️ 4.1 (32 reviews)</div>
+                        </div>
+                    </div>
+                    </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>Silver Leaf - Thailand's leading hub for senior care.</p>
+    </footer>
+    
+</body>
+</html>
